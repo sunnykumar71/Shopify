@@ -1,0 +1,6 @@
+{
+  "name": "Pocket RC Cars Store",
+  "description": "A high-conversion Shopify Dawn replica store for pocket-sized RC cars, complete with modular custom sections, interactive product galleries, dynamic cart, live checkout simulator, and copyable Liquid deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
